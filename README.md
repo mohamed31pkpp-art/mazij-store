@@ -1,0 +1,1 @@
+# mazij-store
